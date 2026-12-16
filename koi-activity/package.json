@@ -1,0 +1,14 @@
+{
+  "name": "koi-activity",
+  "private": true,
+  "type": "module",
+  "description": "My GitHub contributions as food for the koi from my portfolio",
+  "scripts": {
+    "build": "node make.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@napi-rs/canvas": "^1.2.1",
+    "sharp": "^0.35.6"
+  }
+}
