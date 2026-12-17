@@ -7,7 +7,7 @@
   <a href="mailto:df.btabares@unillanos.edu.co">email</a>
 </p>
 
-<img src="assets/panel.svg" width="100%" alt="Projects: chasles, pga-3d-visualizer, solar-irradiance-monitor, microservice-criticality. Log: 1st place at the 1st (Oct 2025) and 2nd (Nov 2026) Game Jam Unillanos, chasles on npm, exchange in Brazil in 2027. Tools: C++, Go, Python, JavaScript, Java, ESP32, Godot, Blender, PostgreSQL, Git, Docker, Linux">
+<img src="assets/panel.svg" width="100%" alt="Projects: chasles, pga-3d-visualizer, solar-irradiance-monitor, microservice-criticality. Log: 1st place at the 1st Game Jam Unillanos (Oct 2025), speaker at the CICI 2026 congress (Oct 2026), 1st place at the 2nd Game Jam Unillanos (Nov 2026), exchange in Brazil in 2027. Tools: C++, Go, Python, JavaScript, Java, ESP32, Godot, Blender, PostgreSQL, Git, Docker, Linux">
 
 <p align="center">
   <a href="https://github.com/FelipeBeltranING/chasles">chasles</a> ·
